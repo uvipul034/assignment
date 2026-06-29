@@ -1,0 +1,228 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #e5e5e5;
+}
+
+/* Mobile Wrapper Container */
+.app-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.mobile-view {
+    width: 375px;
+    height: 812px;
+    /* Standard mobile height */
+    background-color: #f7f8f9;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Screen Common Styles */
+.screen {
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2226;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+
+.btn-primary {
+    background-color: #6c25ff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #d8c8fa;
+    color: #1d2226;
+}
+
+.btn-disabled {
+    background-color: #cbcbcb;
+    color: white;
+    cursor: not-allowed;
+}
+
+.welcome-footer {
+    margin-top: auto;
+    padding-bottom: 20px;
+}
+
+/* Form Inputs */
+.form-group {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    position: absolute;
+    top: -8px;
+    left: 12px;
+    background-color: #f7f8f9;
+    padding: 0 4px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #6c25ff;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 12px;
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: transparent;
+    box-sizing: border-box;
+    color: #1d2226;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #6c25ff;
+}
+
+/* Specific to Registration Screen */
+.radio-group-container {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.radio-group-label {
+    font-size: 14px;
+    color: #1d2226;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.radio-options {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #1d2226;
+    cursor: pointer;
+}
+
+.radio-option input {
+    margin-right: 8px;
+    accent-color: #6c25ff;
+    width: 18px;
+    height: 18px;
+}
+
+/* Profile Screen */
+.profile-screen {
+    padding: 0;
+    background-color: #f7f8f9;
+}
+
+.profile-header-bar {
+    background-color: white;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d2226;
+    margin-bottom: 20px;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+.avatar-container {
+    position: relative;
+    margin-right: 20px;
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.camera-icon {
+    position: absolute;
+    bottom: 0;
+    right: -5px;
+    background-color: #6c25ff;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+.user-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #1d2226;
+}
+
+.user-details p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.profile-bio {
+    padding: 0 20px;
+    font-size: 14px;
+    color: #1d2226;
+    line-height: 1.6;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #d1d1d1;
+}
+
+.form-footer {
+    margin-top: auto;
+    padding-bottom: 20px;
+}
